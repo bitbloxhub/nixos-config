@@ -41,9 +41,15 @@
           };
         };
         # Inherit PATH from the user systemd manager, not the upstream service default.
-        systemd.user.services.albedo.Service.Environment = lib.mkForce [
-          "ALBEDO_HOME=%h/.albedo"
-        ];
+        # Start after graphical-session so that Niri can run import-environment
+        systemd.user.services.albedo = {
+          Install.WantedBy = lib.mkForce [ "graphical-session.target" ];
+          Service.Environment = lib.mkForce [ "ALBEDO_HOME=%h/.albedo" ];
+          Unit = {
+            After = lib.mkAfter [ "graphical-session.target" ];
+            PartOf = [ "graphical-session.target" ];
+          };
+        };
       };
     };
   };
