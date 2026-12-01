@@ -235,4 +235,9 @@ return {
 			},
 		},
 	},
+	{
+		"gleam",
+		---@type vim.lsp.ClientConfig
+		lsp = {},
+	},
 }
