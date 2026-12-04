@@ -94,12 +94,12 @@
                 }
                 # tangled (ssh)
                 {
-                  condition = "hasconfig:remote.*.url:git@tangled.sh:*/**";
+                  condition = "hasconfig:remote.*.url:git@tangled.org:*/**";
                   contents.user = identities.tangled;
                 }
                 # tangled (https)
                 {
-                  condition = "hasconfig:remote.*.url:https://tangled.sh/**";
+                  condition = "hasconfig:remote.*.url:https://tangled.org/**";
                   contents.user = identities.tangled;
                 }
               ];

@@ -39,7 +39,7 @@
             settings = {
               "*".controlMaster = "no";
               "github.com".identityFile = "~/.ssh/id_ed25519_github";
-              "tangled.sh".identityFile = "~/.ssh/id_ed25519_tangled";
+              "tangled.org".identityFile = "~/.ssh/id_ed25519_tangled";
             };
             enableDefaultConfig = false;
           };
