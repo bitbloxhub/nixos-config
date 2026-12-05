@@ -35,6 +35,11 @@
 	}: Props = $props()
 	let contentImage = $state(false)
 	let hasNotificationTimeout = $derived(notification.expiresAt !== null)
+	let notificationIcon = $derived(
+		notification.appName === "YAWSF" && notification.summary === "Device unplugged"
+			? "mdi:power-plug-off"
+			: "mdi:bell-outline",
+	)
 
 	function hasImageSource(icon: string): boolean {
 		return (
@@ -151,7 +156,7 @@
 					onload={classifyImage}
 				/>
 			{:else}
-				<Icon icon="mdi:bell-outline" width="22" height="22" />
+				<Icon icon={notificationIcon} width="22" height="22" />
 			{/if}
 		</div>
 

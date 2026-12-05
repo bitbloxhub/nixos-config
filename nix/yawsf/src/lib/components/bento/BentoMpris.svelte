@@ -57,9 +57,6 @@
 			? mprisSource.serviceName
 			: automaticMprisSourceValue,
 	)
-	let progress = $derived(
-		activePlayer?.length ? Math.min(activePlayer.position / activePlayer.length, 1) : 0,
-	)
 
 	onMount(() => {
 		void playersQuery.refetch()

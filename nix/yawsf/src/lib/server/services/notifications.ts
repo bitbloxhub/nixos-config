@@ -101,6 +101,7 @@ export interface NotificationService {
 	dismiss(id: number): boolean
 	invokeAction(id: number, actionId: string): boolean
 	available(): boolean
+	notify(summary: string, body: string, urgency: number, expireTimeout: number): number
 	stop(): Promise<void>
 }
 
@@ -331,6 +332,18 @@ export async function startNotifications(): Promise<NotificationService> {
 		},
 		invokeAction,
 		available: () => ownsName,
+		notify(summary, body, urgency, expireTimeout) {
+			return addNotification(
+				"YAWSF",
+				0,
+				"",
+				summary,
+				body,
+				[],
+				{ urgency: { value: urgency } as Variant },
+				expireTimeout,
+			)
+		},
 		async stop() {
 			if (stopped) return
 			stopped = true

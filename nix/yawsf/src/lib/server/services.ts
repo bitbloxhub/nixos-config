@@ -11,6 +11,7 @@ import { startTopbars } from "./services/topbars"
 import { startBentoWindows, type BentoWindowsService } from "./services/bento-windows"
 import { startCava, type CavaService } from "./services/cava"
 import { startTimezone, type TimezoneService } from "./services/timezone"
+import { startPower, type PowerService } from "./services/power"
 
 export interface StartInfo {
 	protocol: "yawsf-v1"
@@ -26,6 +27,7 @@ export interface Services {
 	bentoWindows: BentoWindowsService
 	cava: CavaService
 	timezone: TimezoneService
+	power: PowerService
 	stop(): Promise<void>
 }
 
@@ -73,6 +75,7 @@ async function startServices(info: StartInfo, shellUrl: string): Promise<Service
 	const notificationWindows = startNotificationWindows(info, shellUrl, niri, notifications)
 	const bentoWindows = startBentoWindows(info, shellUrl, niri)
 	const cava = startCava()
+	const power = startPower(notifications)
 
 	return {
 		mpris,
@@ -82,6 +85,7 @@ async function startServices(info: StartInfo, shellUrl: string): Promise<Service
 		bentoWindows,
 		cava,
 		timezone,
+		power,
 		async stop() {
 			await Promise.all([notificationWindows.stop(), bentoWindows.stop(), topbars.stop()])
 			await Promise.all([
@@ -90,6 +94,7 @@ async function startServices(info: StartInfo, shellUrl: string): Promise<Service
 				notifications.stop(),
 				cava.stop(),
 				timezone.stop(),
+				power.stop(),
 			])
 		},
 	}
