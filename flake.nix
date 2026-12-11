@@ -294,6 +294,10 @@
         nixpkgs.follows = "nixpkgs";
       };
     };
+    rom = {
+      url = "github:manic-systems/rom";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
     skills-flake = {
       url = "github:bitbloxhub/skills-flake";
       inputs = {

@@ -1297,6 +1297,26 @@
         "type": "github"
       }
     },
+    "rom": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796858929,
+        "narHash": "sha256-A23ZEz77HnPHnYzdsN7r6pfCSb7WiBEHC9dayXeZ+DU=",
+        "owner": "manic-systems",
+        "repo": "rom",
+        "rev": "f6e3d3dae901f539f40f63beac89b27e68f708e6",
+        "type": "github"
+      },
+      "original": {
+        "owner": "manic-systems",
+        "repo": "rom",
+        "type": "github"
+      }
+    },
     "root": {
       "inputs": {
         "actions-nix": "actions-nix",
@@ -1342,6 +1362,7 @@
         "nixpkgs": "nixpkgs",
         "pedantix": "pedantix",
         "reaper-flake": "reaper-flake",
+        "rom": "rom",
         "skills-flake": "skills-flake",
         "sops-nix": "sops-nix",
         "spicetify-nix": "spicetify-nix",

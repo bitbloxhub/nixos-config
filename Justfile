@@ -11,4 +11,4 @@ deploy +$hosts=hostname:
 		| split row " "
 		| each {|host| $".#($host)"}
 	)
-	deploy -s --targets ...$hosts
+	deploy -s --targets ...$hosts -- --log-format internal-json out+err>| rom
