@@ -103,11 +103,23 @@
       in
       lib.mkIf (user.config.stasis.enable && user.config.niri.enable) {
         home.packages = [ pkgs.stasis ];
-        programs.niri.settings.spawn-at-startup = [
-          {
-            command = [ "stasis" ];
-          }
-        ];
+        systemd.user.services.stasis = {
+          Install.WantedBy = [ "niri.service" ];
+          Service = {
+            ExecReload = "${lib.getExe pkgs.stasis} reload";
+            ExecStart = lib.getExe pkgs.stasis;
+            Restart = "on-failure";
+            RestartSec = 2;
+            Type = "simple";
+          };
+          Unit = {
+            After = [ "graphical-session.target" ];
+            ConditionPathExists = "%t";
+            Description = "Stasis Wayland Idle Manager";
+            PartOf = [ "graphical-session.target" ];
+            Requisite = [ "graphical-session.target" ];
+          };
+        };
         xdg.configFile."stasis/stasis.rune" = {
           force = true;
           text = ''

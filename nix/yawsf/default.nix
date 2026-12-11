@@ -132,19 +132,24 @@
           }
 
           (lib.mkIf user.config.niri.enable {
-            programs.niri.settings = {
-              binds."Mod+Shift+B".action.spawn = [
-                (lib.getExe bentoToggle)
-              ];
-              spawn-at-startup = [
-                {
-                  command = [
-                    (lib.getExe inputs'.yawsf.packages.default)
-                    "--webapp-command"
-                    (lib.getExe self'.packages.yawsf-webapp)
-                  ];
-                }
-              ];
+            programs.niri.settings.binds."Mod+Shift+B".action.spawn = [
+              (lib.getExe bentoToggle)
+            ];
+            systemd.user.services.yawsf = {
+              Install.WantedBy = [ "niri.service" ];
+              Service = {
+                ExecStart = "${lib.getExe inputs'.yawsf.packages.default} --webapp-command ${lib.getExe self'.packages.yawsf-webapp}";
+                KillMode = "control-group";
+                Restart = "on-failure";
+                # The spawned Node webapp ignores SIGTERM; don't wait systemd's 90s default.
+                TimeoutStopSec = "5s";
+              };
+              Unit = {
+                After = [ "graphical-session.target" ];
+                Description = "YAWSF compositor integration";
+                PartOf = [ "graphical-session.target" ];
+                Requisite = [ "graphical-session.target" ];
+              };
             };
           })
         ]
