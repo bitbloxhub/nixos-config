@@ -44,11 +44,12 @@
       flake = false;
     };
     albedo = {
-      url = "git+https://tangled.org/okami.mom/albedo";
+      url = "git+https://tangled.org/bitbloxhub.tngl.sh/albedo?ref=megamerge";
       inputs = {
         flake-parts.follows = "flake-parts";
+        gomod2nix.inputs.flake-utils.follows = "flake-utils";
+        home-manager.follows = "home-manager";
         import-tree.follows = "import-tree";
-        nixpkgs.follows = "nixpkgs";
         tg.follows = "";
         treefmt-nix.follows = "treefmt-nix";
       };

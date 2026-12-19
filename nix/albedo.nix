@@ -6,11 +6,14 @@
 }:
 {
   flake-file.inputs.albedo = {
-    url = "git+https://tangled.org/okami.mom/albedo";
+    # url = "git+https://tangled.org/okami.mom/albedo";
+    url = "git+https://tangled.org/bitbloxhub.tngl.sh/albedo?ref=megamerge";
     inputs = {
       flake-parts.follows = "flake-parts";
+      gomod2nix.inputs.flake-utils.follows = "flake-utils";
+      home-manager.follows = "home-manager";
       import-tree.follows = "import-tree";
-      nixpkgs.follows = "nixpkgs";
+      # nixpkgs.follows = "nixpkgs"; # wasm-bindgen issue
       tg.follows = ""; # devShell-only input
       treefmt-nix.follows = "treefmt-nix";
       # pyproject-nix.follows = "pyproject-nix";
@@ -39,6 +42,10 @@
             allowedNetworks = [ ];
             port = 26686;
           };
+          settings.extensions = {
+            enabled.degoog = true;
+            degoog.endpoint = "https://degoog.org";
+          };
         };
         # Inherit PATH from the user systemd manager, not the upstream service default.
         # Start after graphical-session so that Niri can run import-environment
@@ -47,6 +54,7 @@
           Service.Environment = lib.mkForce [ "ALBEDO_HOME=%h/.albedo" ];
           Unit = {
             After = lib.mkAfter [ "graphical-session.target" ];
+            Requisite = [ "graphical-session.target" ];
             PartOf = [ "graphical-session.target" ];
           };
         };
