@@ -37,14 +37,14 @@
         programs.albedo.enable = true;
         services.albedo = {
           enable = true;
+          settings.extensions = {
+            degoog.endpoint = "https://degoog.org";
+            enabled.degoog = true;
+          };
           web = {
             enable = true;
             allowedNetworks = [ ];
             port = 26686;
-          };
-          settings.extensions = {
-            enabled.degoog = true;
-            degoog.endpoint = "https://degoog.org";
           };
         };
         # Inherit PATH from the user systemd manager, not the upstream service default.
@@ -54,8 +54,8 @@
           Service.Environment = lib.mkForce [ "ALBEDO_HOME=%h/.albedo" ];
           Unit = {
             After = lib.mkAfter [ "graphical-session.target" ];
-            Requisite = [ "graphical-session.target" ];
             PartOf = [ "graphical-session.target" ];
+            Requisite = [ "graphical-session.target" ];
           };
         };
       };
