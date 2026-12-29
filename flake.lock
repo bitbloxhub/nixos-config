@@ -47,6 +47,7 @@
         "flake-parts": [
           "flake-parts"
         ],
+        "gleam-openapi": "gleam-openapi",
         "gomod2nix": "gomod2nix",
         "home-manager": [
           "home-manager"
@@ -61,22 +62,20 @@
         "treefmt-nix": [
           "treefmt-nix"
         ],
-        "usage-core": "usage-core",
         "uv2nix": "uv2nix"
       },
       "locked": {
-        "lastModified": 1797284349,
-        "narHash": "sha256-0UZcsq6Nt52n3jh5Yun6Y7OxKvrlVujrOdgN4m0lcK8=",
-        "ref": "megamerge",
-        "rev": "3ebd562e43d5d40c474102caf3ace1c5a54aa133",
-        "revCount": 4529,
+        "lastModified": 1798559551,
+        "narHash": "sha256-2TXIKhuPnPCc7fBZT5mVJ2PVng+CYkX3+3z165kp5o0=",
+        "ref": "refs/heads/main",
+        "rev": "4ea15788895178b6305fd008e9ded00802a4d934",
+        "revCount": 5306,
         "type": "git",
-        "url": "https://tangled.org/bitbloxhub.tngl.sh/albedo"
+        "url": "https://tangled.org/okami.mom/albedo"
       },
       "original": {
-        "ref": "megamerge",
         "type": "git",
-        "url": "https://tangled.org/bitbloxhub.tngl.sh/albedo"
+        "url": "https://tangled.org/okami.mom/albedo"
       }
     },
     "angrr": {
@@ -662,6 +661,24 @@
         "owner": "hercules-ci",
         "repo": "gitignore.nix",
         "type": "github"
+      }
+    },
+    "gleam-openapi": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1798417196,
+        "narHash": "sha256-xj9jdVDhlRRsg+ew87+p5QtMnRy5dI24NQOvWGOQvvk=",
+        "ref": "main",
+        "rev": "172fc92d1ead129d6f631d21fd6f73b84d63335e",
+        "revCount": 10,
+        "type": "git",
+        "url": "https://tangled.org/albedo.sh/gleam-openapi"
+      },
+      "original": {
+        "ref": "main",
+        "rev": "172fc92d1ead129d6f631d21fd6f73b84d63335e",
+        "type": "git",
+        "url": "https://tangled.org/albedo.sh/gleam-openapi"
       }
     },
     "gomod2nix": {
@@ -1651,24 +1668,6 @@
         "owner": "numtide",
         "repo": "treefmt-nix",
         "type": "github"
-      }
-    },
-    "usage-core": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1792887416,
-        "narHash": "sha256-4F7zfg53OT8OzWcZ7IQsz8+39MW9e2PhWH9ZnbJwVTk=",
-        "ref": "main",
-        "rev": "4d3aaca676265ee8f9000508b1b15d94d4edd240",
-        "revCount": 14,
-        "type": "git",
-        "url": "https://tangled.org/ptr.pet/provide-usage"
-      },
-      "original": {
-        "ref": "main",
-        "rev": "4d3aaca676265ee8f9000508b1b15d94d4edd240",
-        "type": "git",
-        "url": "https://tangled.org/ptr.pet/provide-usage"
       }
     },
     "userborn": {
