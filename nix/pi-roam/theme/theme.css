@@ -1,0 +1,365 @@
+/* Catppuccin Mocha: semantic tokens and Fira Code typography. */
+html:root:root {
+	color-scheme: dark;
+	--primitive-font-family-sans-serif: "Fira Code", monospace;
+	--primitive-font-family-serif: "Fira Code", monospace;
+	--primitive-font-family-mono: "Fira Code", monospace;
+	--semantic-font-family-ui: "Fira Code", monospace;
+	--semantic-font-family-prose: "Fira Code", monospace;
+	--semantic-font-family-code: "Fira Code", monospace;
+	--semantic-color-background-activity: color-mix(
+		in srgb,
+		var(--ctp-mocha-mauve) 8%,
+		transparent
+	);
+	--semantic-color-background-backdrop: color-mix(
+		in srgb,
+		var(--ctp-mocha-crust) 70%,
+		transparent
+	);
+	--semantic-color-background-canvas: var(--ctp-mocha-base);
+	--semantic-color-background-checkbox: var(--ctp-mocha-surface0);
+	--semantic-color-background-checkbox-active: var(--ctp-mocha-surface1);
+	--semantic-color-background-checkbox-hover: var(--ctp-mocha-surface1);
+	--semantic-color-background-checkbox-selected: var(--ctp-mocha-mauve);
+	--semantic-color-background-fill-data-viz-100: var(--ctp-mocha-mauve);
+	--semantic-color-background-fill-data-viz-1000: var(--ctp-mocha-lavender);
+	--semantic-color-background-fill-data-viz-200: var(--ctp-mocha-blue);
+	--semantic-color-background-fill-data-viz-300: var(--ctp-mocha-green);
+	--semantic-color-background-fill-data-viz-400: var(--ctp-mocha-peach);
+	--semantic-color-background-fill-data-viz-500: var(--ctp-mocha-pink);
+	--semantic-color-background-fill-data-viz-600: var(--ctp-mocha-teal);
+	--semantic-color-background-fill-data-viz-700: var(--ctp-mocha-yellow);
+	--semantic-color-background-fill-data-viz-800: var(--ctp-mocha-sapphire);
+	--semantic-color-background-fill-data-viz-900: var(--ctp-mocha-maroon);
+	--semantic-color-background-fill-ghost: transparent;
+	--semantic-color-background-fill-ghost-active: var(--ctp-mocha-surface1);
+	--semantic-color-background-fill-ghost-hover: var(--ctp-mocha-surface1);
+	--semantic-color-background-fill-ghost-information: transparent;
+	--semantic-color-background-fill-ghost-information-active: color-mix(
+		in srgb,
+		var(--ctp-mocha-blue) 18%,
+		transparent
+	);
+	--semantic-color-background-fill-ghost-information-hover: color-mix(
+		in srgb,
+		var(--ctp-mocha-blue) 10%,
+		transparent
+	);
+	--semantic-color-background-fill-ghost-negative: transparent;
+	--semantic-color-background-fill-ghost-negative-active: color-mix(
+		in srgb,
+		var(--ctp-mocha-red) 18%,
+		transparent
+	);
+	--semantic-color-background-fill-ghost-negative-hover: color-mix(
+		in srgb,
+		var(--ctp-mocha-red) 10%,
+		transparent
+	);
+	--semantic-color-background-fill-ghost-neutral: transparent;
+	--semantic-color-background-fill-ghost-neutral-active: var(
+		--ctp-mocha-surface1
+	);
+	--semantic-color-background-fill-ghost-neutral-hover: var(
+		--ctp-mocha-surface1
+	);
+	--semantic-color-background-fill-ghost-positive: transparent;
+	--semantic-color-background-fill-ghost-positive-active: color-mix(
+		in srgb,
+		var(--ctp-mocha-green) 18%,
+		transparent
+	);
+	--semantic-color-background-fill-ghost-positive-hover: color-mix(
+		in srgb,
+		var(--ctp-mocha-green) 10%,
+		transparent
+	);
+	--semantic-color-background-fill-ghost-warning-active: color-mix(
+		in srgb,
+		var(--ctp-mocha-yellow) 18%,
+		transparent
+	);
+	--semantic-color-background-fill-ghost-warning-hover: color-mix(
+		in srgb,
+		var(--ctp-mocha-yellow) 10%,
+		transparent
+	);
+	--semantic-color-background-fill-inverse: var(--ctp-mocha-text);
+	--semantic-color-background-fill-inverse-active: var(--ctp-mocha-subtext0);
+	--semantic-color-background-fill-inverse-hover: var(--ctp-mocha-subtext1);
+	--semantic-color-background-fill-primary: var(--ctp-mocha-mauve);
+	--semantic-color-background-fill-primary-active: color-mix(
+		in srgb,
+		var(--ctp-mocha-mauve) 70%,
+		var(--ctp-mocha-surface1)
+	);
+	--semantic-color-background-fill-primary-hover: color-mix(
+		in srgb,
+		var(--ctp-mocha-mauve) 85%,
+		var(--ctp-mocha-surface1)
+	);
+	--semantic-color-background-fill-primary-information: var(--ctp-mocha-blue);
+	--semantic-color-background-fill-primary-information-active: color-mix(
+		in srgb,
+		var(--ctp-mocha-blue) 70%,
+		var(--ctp-mocha-surface1)
+	);
+	--semantic-color-background-fill-primary-information-hover: color-mix(
+		in srgb,
+		var(--ctp-mocha-blue) 85%,
+		var(--ctp-mocha-surface1)
+	);
+	--semantic-color-background-fill-primary-negative: var(--ctp-mocha-red);
+	--semantic-color-background-fill-primary-negative-active: color-mix(
+		in srgb,
+		var(--ctp-mocha-red) 70%,
+		var(--ctp-mocha-surface1)
+	);
+	--semantic-color-background-fill-primary-negative-hover: color-mix(
+		in srgb,
+		var(--ctp-mocha-red) 85%,
+		var(--ctp-mocha-surface1)
+	);
+	--semantic-color-background-fill-primary-neutral: var(--ctp-mocha-mauve);
+	--semantic-color-background-fill-primary-neutral-active: var(
+		--ctp-mocha-mauve
+	);
+	--semantic-color-background-fill-primary-neutral-hover: var(
+		--ctp-mocha-mauve
+	);
+	--semantic-color-background-fill-primary-positive: var(--ctp-mocha-green);
+	--semantic-color-background-fill-primary-positive-active: color-mix(
+		in srgb,
+		var(--ctp-mocha-green) 70%,
+		var(--ctp-mocha-surface1)
+	);
+	--semantic-color-background-fill-primary-positive-hover: color-mix(
+		in srgb,
+		var(--ctp-mocha-green) 85%,
+		var(--ctp-mocha-surface1)
+	);
+	--semantic-color-background-fill-primary-warning: var(--ctp-mocha-yellow);
+	--semantic-color-background-fill-primary-warning-active: color-mix(
+		in srgb,
+		var(--ctp-mocha-yellow) 70%,
+		var(--ctp-mocha-surface1)
+	);
+	--semantic-color-background-fill-primary-warning-hover: color-mix(
+		in srgb,
+		var(--ctp-mocha-yellow) 85%,
+		var(--ctp-mocha-surface1)
+	);
+	--semantic-color-background-fill-secondary: var(--ctp-mocha-surface0);
+	--semantic-color-background-fill-secondary-active: var(
+		--ctp-mocha-surface1
+	);
+	--semantic-color-background-fill-secondary-hover: var(--ctp-mocha-surface1);
+	--semantic-color-background-fill-secondary-information: color-mix(
+		in srgb,
+		var(--ctp-mocha-blue) 12%,
+		var(--ctp-mocha-base)
+	);
+	--semantic-color-background-fill-secondary-information-active: color-mix(
+		in srgb,
+		var(--ctp-mocha-blue) 28%,
+		var(--ctp-mocha-base)
+	);
+	--semantic-color-background-fill-secondary-information-hover: color-mix(
+		in srgb,
+		var(--ctp-mocha-blue) 20%,
+		var(--ctp-mocha-base)
+	);
+	--semantic-color-background-fill-secondary-negative: color-mix(
+		in srgb,
+		var(--ctp-mocha-red) 12%,
+		var(--ctp-mocha-base)
+	);
+	--semantic-color-background-fill-secondary-negative-active: color-mix(
+		in srgb,
+		var(--ctp-mocha-red) 28%,
+		var(--ctp-mocha-base)
+	);
+	--semantic-color-background-fill-secondary-negative-hover: color-mix(
+		in srgb,
+		var(--ctp-mocha-red) 20%,
+		var(--ctp-mocha-base)
+	);
+	--semantic-color-background-fill-secondary-positive: color-mix(
+		in srgb,
+		var(--ctp-mocha-green) 12%,
+		var(--ctp-mocha-base)
+	);
+	--semantic-color-background-fill-secondary-positive-active: color-mix(
+		in srgb,
+		var(--ctp-mocha-green) 28%,
+		var(--ctp-mocha-base)
+	);
+	--semantic-color-background-fill-secondary-positive-hover: color-mix(
+		in srgb,
+		var(--ctp-mocha-green) 20%,
+		var(--ctp-mocha-base)
+	);
+	--semantic-color-background-fill-secondary-warning: color-mix(
+		in srgb,
+		var(--ctp-mocha-yellow) 12%,
+		var(--ctp-mocha-base)
+	);
+	--semantic-color-background-fill-secondary-warning-active: color-mix(
+		in srgb,
+		var(--ctp-mocha-yellow) 28%,
+		var(--ctp-mocha-base)
+	);
+	--semantic-color-background-fill-secondary-warning-hover: color-mix(
+		in srgb,
+		var(--ctp-mocha-yellow) 20%,
+		var(--ctp-mocha-base)
+	);
+	--semantic-color-background-fill-selected: var(--ctp-mocha-mauve);
+	--semantic-color-background-fill-selected-active: var(--ctp-mocha-mauve);
+	--semantic-color-background-fill-selected-hover: var(--ctp-mocha-mauve);
+	--semantic-color-background-media: var(--ctp-mocha-surface0);
+	--semantic-color-background-radio: var(--ctp-mocha-surface0);
+	--semantic-color-background-radio-active: var(--ctp-mocha-surface1);
+	--semantic-color-background-radio-hover: var(--ctp-mocha-surface1);
+	--semantic-color-background-radio-selected: var(--ctp-mocha-mauve);
+	--semantic-color-background-radio-selected-active: var(--ctp-mocha-mauve);
+	--semantic-color-background-radio-selected-hover: var(--ctp-mocha-mauve);
+	--semantic-color-background-scrim: color-mix(
+		in srgb,
+		var(--ctp-mocha-crust) 70%,
+		transparent
+	);
+	--semantic-color-background-scrim-hover: color-mix(
+		in srgb,
+		var(--ctp-mocha-crust) 45%,
+		transparent
+	);
+	--semantic-color-background-skeleton: var(--ctp-mocha-surface0);
+	--semantic-color-background-slider-progress: var(--ctp-mocha-mauve);
+	--semantic-color-background-slider-progress-active: var(--ctp-mocha-mauve);
+	--semantic-color-background-slider-progress-hover: var(--ctp-mocha-mauve);
+	--semantic-color-background-slider-track: var(--ctp-mocha-surface0);
+	--semantic-color-background-slider-track-active: var(--ctp-mocha-surface1);
+	--semantic-color-background-slider-track-endstop: var(--ctp-mocha-surface0);
+	--semantic-color-background-slider-track-hover: var(--ctp-mocha-surface1);
+	--semantic-color-background-surface: var(--ctp-mocha-mantle);
+	--semantic-color-background-switch: var(--ctp-mocha-overlay0);
+	--semantic-color-background-switch-knob: var(--ctp-mocha-crust);
+	--semantic-color-background-switch-selected: var(--ctp-mocha-mauve);
+	--semantic-color-border-edge: var(--ctp-mocha-surface1);
+	--semantic-color-border-information: var(--ctp-mocha-blue);
+	--semantic-color-border-negative: var(--ctp-mocha-red);
+	--semantic-color-border-positive: var(--ctp-mocha-green);
+	--semantic-color-border-primary: var(--ctp-mocha-surface1);
+	--semantic-color-border-secondary: var(--ctp-mocha-surface1);
+	--semantic-color-border-warning: var(--ctp-mocha-yellow);
+	--semantic-color-focus-halo: color-mix(
+		in srgb,
+		var(--ctp-mocha-mauve) 35%,
+		transparent
+	);
+	--semantic-color-focus-halo-negative: color-mix(
+		in srgb,
+		var(--ctp-mocha-red) 35%,
+		transparent
+	);
+	--semantic-color-focus-ring: var(--ctp-mocha-mauve);
+	--semantic-color-focus-ring-negative: var(--ctp-mocha-red);
+	--semantic-color-focus-ring-positive: var(--ctp-mocha-green);
+	--semantic-color-focus-ring-warning: var(--ctp-mocha-yellow);
+	--semantic-color-icon-checkbox-indicator: var(
+		--semantic-color-icon-on-selected-fill
+	);
+	--semantic-color-icon-information: var(--ctp-mocha-blue);
+	--semantic-color-icon-link: var(--ctp-mocha-mauve);
+	--semantic-color-icon-negative: var(--ctp-mocha-red);
+	--semantic-color-icon-on-inverse-fill: var(--ctp-mocha-crust);
+	--semantic-color-icon-on-primary-fill: var(--ctp-mocha-base);
+	--semantic-color-icon-on-secondary-fill: var(--ctp-mocha-text);
+	--semantic-color-icon-on-secondary-fill-information: var(--ctp-mocha-blue);
+	--semantic-color-icon-on-secondary-fill-negative: var(--ctp-mocha-red);
+	--semantic-color-icon-on-secondary-fill-positive: var(--ctp-mocha-green);
+	--semantic-color-icon-on-secondary-fill-warning: var(--ctp-mocha-yellow);
+	--semantic-color-icon-on-selected-fill: var(--ctp-mocha-base);
+	--semantic-color-icon-positive: var(--ctp-mocha-green);
+	--semantic-color-icon-primary: var(--ctp-mocha-text);
+	--semantic-color-icon-radio-indicator: var(
+		--semantic-color-icon-on-selected-fill
+	);
+	--semantic-color-icon-secondary: var(--ctp-mocha-subtext0);
+	--semantic-color-icon-warning: var(--ctp-mocha-yellow);
+	--semantic-color-logo-earendil: var(--ctp-mocha-text);
+	--semantic-color-logo-monochrome: var(--ctp-mocha-text);
+	--semantic-color-logo-symbol-1: var(--ctp-mocha-text);
+	--semantic-color-logo-symbol-2: var(--ctp-mocha-text);
+	--semantic-color-logo-symbol-3: var(--ctp-mocha-text);
+	--semantic-color-logo-symbol-4: var(--ctp-mocha-text);
+	--semantic-color-logo-wordmark: var(--ctp-mocha-text);
+	--semantic-color-text-code: var(--ctp-mocha-text);
+	--semantic-color-text-code-comment: var(--ctp-mocha-subtext0);
+	--semantic-color-text-code-function: var(--ctp-mocha-blue);
+	--semantic-color-text-code-keyword: var(--ctp-mocha-mauve);
+	--semantic-color-text-code-number: var(--ctp-mocha-peach);
+	--semantic-color-text-code-punctuation: var(--ctp-mocha-text);
+	--semantic-color-text-code-string: var(--ctp-mocha-green);
+	--semantic-color-text-code-type: var(--ctp-mocha-text);
+	--semantic-color-text-code-variable: var(--ctp-mocha-text);
+	--semantic-color-text-information: var(--ctp-mocha-blue);
+	--semantic-color-text-link: var(--ctp-mocha-mauve);
+	--semantic-color-text-message-sender-1: var(--ctp-mocha-text);
+	--semantic-color-text-message-sender-2: var(--ctp-mocha-text);
+	--semantic-color-text-message-sender-3: var(--ctp-mocha-text);
+	--semantic-color-text-message-sender-4: var(--ctp-mocha-text);
+	--semantic-color-text-message-sender-5: var(--ctp-mocha-text);
+	--semantic-color-text-message-sender-6: var(--ctp-mocha-text);
+	--semantic-color-text-negative: var(--ctp-mocha-red);
+	--semantic-color-text-on-inverse-fill: var(--ctp-mocha-crust);
+	--semantic-color-text-on-media: var(--ctp-mocha-text);
+	--semantic-color-text-on-primary-fill: var(--ctp-mocha-base);
+	--semantic-color-text-on-secondary-fill: var(--ctp-mocha-text);
+	--semantic-color-text-on-secondary-fill-information: var(--ctp-mocha-blue);
+	--semantic-color-text-on-secondary-fill-negative: var(--ctp-mocha-red);
+	--semantic-color-text-on-secondary-fill-positive: var(--ctp-mocha-green);
+	--semantic-color-text-on-secondary-fill-warning: var(--ctp-mocha-yellow);
+	--semantic-color-text-positive: var(--ctp-mocha-green);
+	--semantic-color-text-primary: var(--ctp-mocha-text);
+	--semantic-color-text-secondary: var(--ctp-mocha-subtext0);
+	--semantic-color-text-warning: var(--ctp-mocha-yellow);
+}
+body,
+button,
+input,
+textarea,
+select,
+pre,
+code {
+	font-family: "Fira Code", monospace;
+}
+
+/* The composer is an action, not an information-colored ghost button. */
+[data-composer-field] [data-composer-send] {
+	color: var(--ctp-mocha-base);
+	border-radius: 50%;
+}
+
+[data-composer-field] [data-composer-send]::before {
+	background: var(--ctp-mocha-mauve);
+	border-radius: inherit;
+}
+
+[data-composer-field] [data-composer-send]:hover:not(:disabled)::before {
+	background: var(--ctp-mocha-lavender);
+}
+
+[data-composer-field] [data-composer-send]:active:not(:disabled)::before {
+	background: var(--ctp-mocha-pink);
+}
+
+[data-composer-field] [data-composer-send]:disabled {
+	color: var(--ctp-mocha-overlay0);
+}
+
+[data-composer-field] [data-composer-send]:disabled::before {
+	background: var(--ctp-mocha-surface1);
+}

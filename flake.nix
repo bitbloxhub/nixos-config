@@ -288,6 +288,10 @@
         treefmt-nix.follows = "treefmt-nix";
       };
     };
+    pi-roam-nix = {
+      url = "github:AodhanHayter/pi-roam-nix";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
     reaper-flake = {
       url = "github:9Prestidigitator/reaper-flake";
       inputs = {
