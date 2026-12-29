@@ -138,6 +138,8 @@
             systemd.user.services.yawsf = {
               Install.WantedBy = [ "niri.service" ];
               Service = {
+                # Avoid WebKit opening primary DRM nodes for its vblank monitor during resume.
+                Environment = [ "WEBKIT_FORCE_VBLANK_TIMER=1" ];
                 ExecStart = "${lib.getExe inputs'.yawsf.packages.default} --webapp-command ${lib.getExe self'.packages.yawsf-webapp}";
                 KillMode = "control-group";
                 Restart = "on-failure";
